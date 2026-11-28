@@ -169,52 +169,27 @@ export const portfolioData = {
     ],
     cards: [
       {
-        title: 'TMDb Movie Data Analysis',
+        title: 'Setlist Scout',
         description:
-          'Exploratory analysis of 10,000 TMDb movies looking at how budgets, genres, and ratings relate to box office revenue.',
-        tech: 'Python, Pandas, Jupyter Notebook',
-        github: 'https://github.com/dpghazi/tmdb-movie-data-analysis',
+          'Pulls your Spotify top artists and cross-references them against the Setlist.fm API to surface upcoming and recent live shows — so you don\'t miss a tour announcement buried in your feed.',
+        tech: 'Python, Spotify API, Setlist.fm API',
+        github: 'https://github.com/dpghazi/setlist-scout',
         external: '',
       },
       {
-        title: 'Time-Series Forecasting (Prophet)',
+        title: 'Log Whisperer',
         description:
-          'Time-series forecasting notebook using Prophet to model seasonal trends and predict future avocado prices.',
-        tech: 'Python, Prophet, Jupyter Notebook',
-        github: 'https://github.com/dpghazi/time-series-forecasting-using-prophet',
+          'Paste any stack trace or system log and get a plain-English breakdown of what went wrong, which component failed, and where to look next. Built from daily frustration debugging telemetry logs.',
+        tech: 'Python, OpenAI API, Click',
+        github: 'https://github.com/dpghazi/log-whisperer',
         external: '',
       },
       {
-        title: 'Skyscanner Flight Schedule',
+        title: 'SF Drift',
         description:
-          "Flight date picker built with Skyscanner's Backpack UI components and covered by automated React tests.",
-        tech: 'React.js, JavaScript, Backpack',
-        github: 'https://github.com/dpghazi/skyscanner-flight-schedule',
-        external: '',
-      },
-      {
-        title: 'E-Commerce A/B Testing',
-        description:
-          'Hypothesis testing and conversion analysis on e-commerce traffic to evaluate whether to ship a redesigned landing page.',
-        tech: 'Python, Statistics, Jupyter Notebook',
-        github: 'https://github.com/dpghazi/ecommerce-ab-testing',
-        external: '',
-      },
-      {
-        title: 'Twitter API Data Analysis',
-        description:
-          'Collected and cleaned WeRateDogs tweets via the Twitter API and paired them with image classification outputs.',
-        tech: 'Python, Twitter API, Pandas',
-        github:
-          'https://github.com/dpghazi/twitter-api-web-scraping-and-data-analysis',
-        external: '',
-      },
-      {
-        title: 'Personal Website (AWS)',
-        description:
-          'Earlier hand-coded personal site in HTML, CSS, and JavaScript, hosted on AWS S3 with Route 53 and CloudFront.',
-        tech: 'HTML, CSS, JavaScript, AWS',
-        github: 'https://github.com/dpghazi/personal-website-aws',
+          'Suggests a San Francisco neighborhood to walk through based on live weather, air quality, and what\'s happening nearby — a small tool for days when you want to get outside but can\'t decide where.',
+        tech: 'React, JavaScript, OpenWeatherMap API, SF Open Data',
+        github: 'https://github.com/dpghazi/sf-drift',
         external: '',
       },
     ],
