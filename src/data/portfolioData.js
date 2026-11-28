@@ -57,7 +57,7 @@ export const portfolioData = {
     techStack: [
       'Python',
       'React.js',
-      'JavaScript ES6+',
+      'JavaScript',
       'PostgreSQL',
       'LLM APIs',
       'REST APIs & Webhooks',
