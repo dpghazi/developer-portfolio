@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#112240" />
+      <stop offset="100%" stop-color="#020c1b" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#64ffda" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0a192f" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="440" fill="url(#bg)" />
+  <rect width="400" height="440" fill="url(#glow)" />
+  <g stroke="#233554" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="88" x2="400" y2="88" />
+    <line x1="0" y1="176" x2="400" y2="176" />
+    <line x1="0" y1="264" x2="400" y2="264" />
+    <line x1="0" y1="352" x2="400" y2="352" />
+    <line x1="80" y1="0" x2="80" y2="440" />
+    <line x1="160" y1="0" x2="160" y2="440" />
+    <line x1="240" y1="0" x2="240" y2="440" />
+    <line x1="320" y1="0" x2="320" y2="440" />
+  </g>
+  <circle cx="200" cy="160" r="64" fill="#1d3557" stroke="#64ffda" stroke-width="2" />
+  <path
+    d="M92 396 C92 308 140 264 200 264 C260 264 308 308 308 396 Z"
+    fill="#1d3557"
+    stroke="#64ffda"
+    stroke-width="2"
+  />
+  <circle cx="200" cy="160" r="88" fill="none" stroke="#64ffda" stroke-dasharray="5 7" stroke-opacity="0.45" />
+  <text
+    x="200"
+    y="418"
+    text-anchor="middle"
+    fill="#8892b0"
+    font-family="monospace"
+    font-size="13"
+  >
+    replace /public/avatar.svg with your photo
+  </text>
+</svg>
