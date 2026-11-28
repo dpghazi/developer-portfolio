@@ -174,7 +174,7 @@ export const portfolioData = {
           'Pulls your Spotify top artists and cross-references them against the Setlist.fm API to surface upcoming and recent live shows — so you don\'t miss a tour announcement buried in your feed.',
         tech: 'Python, Spotify API, Setlist.fm API',
         github: 'https://github.com/dpghazi/setlist-scout',
-        external: '',
+        external: 'https://dpghazi.github.io/setlist-scout/',
       },
       {
         title: 'Log Whisperer',
@@ -182,15 +182,15 @@ export const portfolioData = {
           'Paste any stack trace or system log and get a plain-English breakdown of what went wrong, which component failed, and where to look next. Built from daily frustration debugging telemetry logs.',
         tech: 'Python, OpenAI API, Click',
         github: 'https://github.com/dpghazi/log-whisperer',
-        external: '',
+        external: 'https://dpghazi.github.io/log-whisperer/',
       },
       {
         title: 'SF Drift',
         description:
           'Suggests a San Francisco neighborhood to walk through based on live weather, air quality, and what\'s happening nearby — a small tool for days when you want to get outside but can\'t decide where.',
-        tech: 'React, JavaScript, OpenWeatherMap API, SF Open Data',
+        tech: 'React, JavaScript, Open-Meteo API',
         github: 'https://github.com/dpghazi/sf-drift',
-        external: '',
+        external: 'https://dpghazi.github.io/sf-drift/',
       },
     ],
   },
