@@ -56,11 +56,13 @@ export const portfolioData = {
     techHeading: 'Here are some technologies I have been working with:',
     techStack: [
       'Python',
-      'PostgreSQL',
-      'PySpark',
       'React.js',
       'JavaScript ES6+',
+      'PostgreSQL',
+      'LLM APIs',
+      'REST APIs & Webhooks',
       'AWS',
+      'Linux & Git',
     ],
     closingNote:
       "Away from the terminal, you'll usually find me digging for electronic tracks (hit the spinning icon in the corner if you want a soundtrack), taking long walks around SF, or planning the next trip.",
